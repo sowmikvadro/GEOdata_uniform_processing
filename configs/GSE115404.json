@@ -1,0 +1,39 @@
+{
+  "dataset_id": "GSE115404",
+  "srp_id": "SRP149898",
+  "geo_html_ids": {
+    "projects": [
+      "SRP149898"
+    ],
+    "experiments": [],
+    "bioprojects": [
+      "PRJNA474841"
+    ]
+  },
+  "technology": {
+    "is_10x": true,
+    "reason": "10x keywords found in SRA metadata",
+    "evidence": [
+      "10x chromium"
+    ]
+  },
+  "species": "mouse",
+  "gsm_list": [
+    "GSM3177677",
+    "GSM3177678"
+  ],
+  "srr_list": [
+    "SRR7269504",
+    "SRR7269505"
+  ],
+  "samples": {
+    "GSM3177677": [
+      "SRR7269504"
+    ],
+    "GSM3177678": [
+      "SRR7269505"
+    ]
+  },
+  "status": "APPROVED_FOR_PROCESSING",
+  "generated_at": "2026-02-22T01:00:48"
+}
